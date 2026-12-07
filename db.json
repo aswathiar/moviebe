@@ -1,0 +1,28 @@
+{
+  "movie": [
+    {
+      "movieName": "leo",
+      "director": "aaa",
+      "genre": "Thriller",
+      "releaseYear": "2024",
+      "rating": "4",
+      "id": 6
+    },
+    {
+      "movieName": "three",
+      "director": "ajaja",
+      "genre": "Romance",
+      "releaseYear": "2007",
+      "rating": "5",
+      "id": 7
+    },
+    {
+      "movieName": "ee parakkum thalika",
+      "director": "ertyuj",
+      "genre": "Comedy",
+      "releaseYear": "2000",
+      "rating": "5",
+      "id": 8
+    }
+  ]
+}
